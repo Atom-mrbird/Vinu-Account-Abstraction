@@ -1,0 +1,12 @@
+{
+  "network": "Sepolia",
+  "chainId": 11155111,
+  "verifiedDate": "2026-12-29",
+  "status": "Source Code Verified Exact Match",
+  "compilerVersion": "v0.8.23+commit.f704f362",
+  "contracts": [
+    {"name": "SimpleAccount", "address": "0x19a1A63EcC112DCcADFA57DcA88522e320C3fA53", "url": "https://sepolia.etherscan.io/address/0x19a1A63EcC112DCcADFA57DcA88522e320C3fA53#code", "input": "verification/minimized/SimpleAccount.json"},
+    {"name": "SponsorPaymaster", "address": "0x7C7Be86c7C0D03bD8c600d0Df3d32D6f3De5B62E", "url": "https://sepolia.etherscan.io/address/0x7C7Be86c7C0D03bD8c600d0Df3d32D6f3De5B62E#code", "input": "verification/minimized/SponsorPaymaster.json"},
+    {"name": "TestToken", "address": "0xE6a7c86c65ac5d08E04245f7959fF0AC04e8890B", "url": "https://sepolia.etherscan.io/address/0xE6a7c86c65ac5d08E04245f7959fF0AC04e8890B#code", "input": "verification/minimized/TestToken.json"}
+  ]
+}

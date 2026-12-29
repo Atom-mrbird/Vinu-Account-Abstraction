@@ -1,0 +1,25 @@
+services:
+  anvil:
+    image: ghcr.io/foundry-rs/foundry:latest
+    platform: linux/amd64
+    entrypoint: ["anvil", "--host", "0.0.0.0", "--block-time", "1", "--silent", "--hardfork", "prague"]
+    ports: ["127.0.0.1:18545:8545"]
+    healthcheck:
+      test: ["CMD-SHELL", "cast rpc web3_clientVersion | grep -q anvil"]
+      interval: 3s
+      timeout: 5s
+      retries: 30
+  deployer:
+    image: ghcr.io/pimlicolabs/mock-contract-deployer:main
+    environment: ["ANVIL_RPC=http://anvil:8545"]
+    depends_on:
+      anvil:
+        condition: service_healthy
+  alto:
+    image: ghcr.io/pimlicolabs/alto:latest
+    entrypoint: ["node", "src/lib/cli/alto.js", "run", "--config", "/app/alto-config.json"]
+    ports: ["127.0.0.1:14337:4337"]
+    volumes: ["./alto-config.json:/app/alto-config.json:ro"]
+    depends_on:
+      deployer:
+        condition: service_completed_successfully

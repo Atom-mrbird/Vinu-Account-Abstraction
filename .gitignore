@@ -1,0 +1,23 @@
+node_modules/
+artifacts/
+cache/
+coverage/
+deployments/*.json
+test-bundler/alto-config.json
+
+# Credentials and machine-local files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.DS_Store
+
+# Delivered separately, not part of this repository
+*.mp4
+*.mov
+*.m4v
+*.zip
+*.pdf

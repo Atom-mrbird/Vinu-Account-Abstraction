@@ -1,0 +1,26 @@
+[
+  {
+    "name": "SimpleAccount",
+    "contractAddress": "0x19a1A63EcC112DCcADFA57DcA88522e320C3fA53",
+    "fullyQualifiedName": "contracts/SimpleAccount.sol:SimpleAccount",
+    "compilerVersion": "0.8.23+commit.f704f362.Emscripten.clang",
+    "input": "verification/SimpleAccount.standard-input.json",
+    "constructorArguments": "0x0000000000000000000000000000000071727de22e5e9d8baf0edac6f37da032000000000000000000000000b1956f81753e5dcca21cca2c536f2c2576991a49"
+  },
+  {
+    "name": "SponsorPaymaster",
+    "contractAddress": "0x7C7Be86c7C0D03bD8c600d0Df3d32D6f3De5B62E",
+    "fullyQualifiedName": "contracts/SponsorPaymaster.sol:SponsorPaymaster",
+    "compilerVersion": "0.8.23+commit.f704f362.Emscripten.clang",
+    "input": "verification/SponsorPaymaster.standard-input.json",
+    "constructorArguments": "0x0000000000000000000000000000000071727de22e5e9d8baf0edac6f37da03200000000000000000000000000000000000000000000000000b1a2bc2ec50000000000000000000000000000000000000000000000000000016345785d8a0000"
+  },
+  {
+    "name": "TestToken",
+    "contractAddress": "0xE6a7c86c65ac5d08E04245f7959fF0AC04e8890B",
+    "fullyQualifiedName": "contracts/TestToken.sol:TestToken",
+    "compilerVersion": "0.8.23+commit.f704f362.Emscripten.clang",
+    "input": "verification/TestToken.standard-input.json",
+    "constructorArguments": "0x"
+  }
+]

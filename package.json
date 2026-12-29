@@ -1,0 +1,33 @@
+{
+  "name": "vinu-sponsored-account-abstraction",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ERC-4337 v0.7 sponsored transfers and batch operations",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "demo:local": "hardhat run scripts/demo.js",
+    "demo:full": "node scripts/demo-full.js",
+    "demo:sepolia:full": "node scripts/demo-full.js --sepolia",
+    "demo:bundler-local": "hardhat run scripts/demo.js --network localBundler",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "demo:sepolia": "hardhat run scripts/demo.js --network sepolia",
+    "export:verification": "hardhat run scripts/export-verification.js",
+    "verify:evidence": "hardhat run scripts/verify-evidence.js --network sepolia",
+    "verify:deployments": "hardhat run scripts/verify-deployments.js --network sepolia"
+  },
+  "overrides": {
+    "serialize-javascript": "7.1.7",
+    "tmp": "0.2.7"
+  },
+  "devDependencies": {
+    "@account-abstraction/contracts": "0.7.0",
+    "@nomicfoundation/hardhat-ethers": "3.1.4",
+    "@openzeppelin/contracts": "5.0.2",
+    "chai": "4.5.0",
+    "dotenv": "16.4.7",
+    "ethers": "6.18.0",
+    "hardhat": "2.30.0",
+    "solc": "0.8.23-fixed"
+  }
+}
