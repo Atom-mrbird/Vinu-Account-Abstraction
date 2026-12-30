@@ -86,9 +86,11 @@ npm run export:verification
 - [x] Kullanılan npm sürümlerinde derleme ve 10 yerel test geçti; `npm audit` anlık sonucu 0 kritik, 0 yüksek, 3 orta, 12 düşük. Transitive `tmp` ve `serialize-javascript` sürümleri override edildi; uyumluluk yerelde test edildi, kapsamlı güvenlik denetimi yerine geçmez.
 - [x] Gerçek Pimlico bundler ile Sepolia UserOperation ve dinamik gas tahmini.
 - [x] Sepolia dağıtımı, işlem hash'i ve sponsor depozito/ödeme kanıtı.
-- [x] Demo videosu hazırlandı; bu depoda bulunmaz, ayrıca teslim edilir.
+- [x] Demo videosu hazırlandı; bu depoda bulunmaz ve ayrıca teslim edilmelidir.
+- [ ] Demo videosunun inceleyiciye iletilmesi doğrulanmadı.
 - [x] Üç Sepolia sözleşmesi Etherscan'de kaynak doğrulamasından geçti (Exact Match).
-- [ ] GitHub yayını ve inceleyicilere erişim, depo sahibinin onayına bağlıdır.
+- [x] [GitHub deposu](https://github.com/Atom-mrbird/Vinu-Account-Abstraction) herkese açık yayımlandı.
+- [ ] İnceleyiciye teslimin gönderilmesi doğrulanmadı.
 
 ## Kaynaklar
 
